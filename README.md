@@ -2,7 +2,8 @@
 Do you have a spare or not totally dead notebook battery, i.e. the one being able to power its inner control systems? Talk to her :slightly_smiling_face: She can teach you communicate over SMBus. My DUTs are replacement batteries from [Green Cell](https://allegro.pl/oferta/bateria-pa5024u-1brs-do-toshiba-satellite-c850-c850d-c855-c870-l850-l855-13090315071) and [Polion](https://allegro.pl/oferta/bateria-pa5024u-1brs-do-laptopow-toshiba-17095446861).
 
 ![Toshiba notebook battery SMBus in action](/Assets/Images/toshiba_battery_smbus_in_action.jpg)
-![Toshiba notebook battery SMBus serial monitor](/Assets/Images/toshiba_battery_smbus_serial_monitor.JPG)
+![Toshiba notebook battery SMBus serial monitor [Greencell]](/Assets/Images/toshiba_battery_smbus_serial_monitor.JPG)
+![Toshiba notebook battery SMBus serial monitor [Polion]](/Assets/Images/toshiba_battery_smbus_serial_monitor_2.JPG)
 
 # Missing files?
 Don't worry :slightly_smiling_face: Just log in to MyST and hit Alt-K to generate /Drivers/CMCIS/ and /Drivers/STM32G4xx_HAL_Driver/ based on the .ioc file. After a couple of seconds your project will be ready for building.
